@@ -1,0 +1,4 @@
+[project]
+name = "decoh"
+version = "0.1.0"
+description = "decoh - css var for color values, in Python"
